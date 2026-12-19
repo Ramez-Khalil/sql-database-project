@@ -1,4 +1,6 @@
-# Music Retail SQL Analytics
+# Music retail database coursework
+
+This repository contains the SQL scripts and validation output for my CIS 3050 music retail project. The [companion repository](https://github.com/Ramez-Khalil/music-retail-sql-analytics) includes SQL Server Management Studio screenshots of the same example.
 
 A reproducible Microsoft SQL Server project that explores customer activity, music catalogs, order fulfillment and employee reporting relationships.
 
@@ -54,6 +56,6 @@ The text logs record execution against the synthetic demonstration dataset.
 
 ## Background
 
-Developed from Ramez Khalil's CIS 3050 SQL coursework and rebuilt as a standalone portfolio demonstration. Course instructions and the original submitted report are not redistributed here.
+I adapted my CIS 3050 SQL exercises to run against a synthetic dataset. Course instructions and the original submitted report are not redistributed here.
 
 [Project notes](docs/project-notes.md) explain the public fixture, query assumptions and validation scope.
